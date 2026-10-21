@@ -115,6 +115,38 @@ p, li, address, input, select, textarea, .checkbox-text, .form-input, .booking__
   font-family: var(--font-display);
 }
 
+/* #region radario btn */
+
+.radario-button {
+  display: inline-block;
+  font-size: 20px !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 13px 20px 9px 20px !important;
+  border-radius: var(--radius) !important;
+  cursor: pointer;
+  border: 2px solid transparent !important;
+  transition: all var(--transition) !important;
+  position: relative;
+  overflow: hidden;
+  font-family: var(--font-display) !important;
+}
+
+.radario-button__main {
+  background: linear-gradient(135deg, var(--clr-orange) 0%, #a83200 100%) !important;
+  color: var(--clr-cream) !important;
+  border-color: var(--clr-amber) !important;
+  box-shadow: 0 4px 20px rgba(212,82,10,0.45) !important;
+}
+
+.radario-button__main:hover {
+  background: linear-gradient(135deg, #e86820 0%, var(--clr-orange) 100%) !important;
+  box-shadow: 0 6px 30px rgba(212,82,10,0.7) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* #endregion radario btn */
+
 .btn--primary {
   background: linear-gradient(135deg, var(--clr-orange) 0%, #a83200 100%);
   color: var(--clr-cream);
